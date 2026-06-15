@@ -1,0 +1,6 @@
+{
+  "name": "harvestCS2.ru",
+  "description": "Counter-Strike 2 telemetry-assisted anti-cheat diagnostic & VACnet reporting suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
